@@ -1,0 +1,56 @@
+       Test metrics
+*It quantifiable measurements used to evaluate, track, and improve the efficiency, quality, and performance of testing processes. 
+*They provide objective data for decision-making, help identify areas for improvement
+*It used to report progress to stakeholders
+* key aspects of test metrics are Quantifiable data,purpose,scope and reporting.
+examples 
+*defect density
+*test coverage
+Common types of test metrics
+
+Defect metrics
+*Measure the number, severity, and density of defects found in the software.
+Defect Density
+*The number of defects found per unit of code
+Defect Leakage
+*The number of defects that were not caught during testing and were released to the end-user.
+Test coverage metrics
+*Measure how much of the software's code or functionality has been tested.
+Test Coverage
+*The percentage of total code that is executed by a test suite.
+Test Execution Coverage
+*The percentage of planned test cases that have been executed.
+Test effort metrics
+*Focus on the resources, time, and cost associated with testing.
+Test Execution Time
+*The total time taken to execute test cases.
+Cost Per Test Case/Cost Per Defect
+*The cost incurred to run a single test case or to fix a single defect.
+
+Types of test metrics:
+->process metrics
+->product metrics
+->project metrics
+
+Process Metrics
+->A project's characteristics and execution are defined by process metrics.
+->These features are critical to the SDLC process's improvement and maintenance(stlc)
+Product Metrics
+->A product's size, design, performance, quality, and complexity are defined by product metrics
+->It improve the quality of their software development by utilizing these features by developers.
+Project Metrics
+->It used to assess a project's overall quality.
+->It is used to estimate a project's resources and deliverables, as well as to determine costs, productivity, and flaws.
+
+Risk based testing:
+*It can use the risk items identified during risk analysis, along with the level of risk associated with each risk item to guide the testing
+*It has prioritizes testing efforts based on the potential risk of a feature's failure.
+uses:
+->There is time/resource or budget constraints
+->When a proof of concept is being implemented.
+->When the team is new to the technology platform or to the application under test.
+->When testing in Incremental models or Iterative models.
+->Security testing is done in Cloud computing environments.
+
+
+
